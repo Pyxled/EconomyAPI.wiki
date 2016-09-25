@@ -74,7 +74,7 @@ Registering your currency to the API is quite simple. Here is an example below.
     EconomyRegistrar.useCurrency(<Your class that implements currency>);
 
 # How to access currency functions.
-You may want to access currency functions when you are depositing/withdrawing or even resetting a players balance. Here is an example of what this looks like below.
+You may want to access currency functions when you are depositing/withdrawing or even resetting a players balance. Here is an example of what this looks like below. Please note EconomyRegistrar.getCurrency(); throws a CurrencyNotFoundException if no currency has been found.
 
     Currency currency = EconomyRegistrar.getCurrency();
     
