@@ -71,7 +71,7 @@ Defining your own currency is very simple and very easy with this API all you ha
 # How to register your own currency.
 Registering your currency to the API is quite simple. Here is an example below.
 
-    EconomyRegistrar.userCurrency(<Your class that implements currency>);
+    EconomyRegistrar.useCurrency(<Your class that implements currency>);
 
 # How to access currency functions.
 You may want to access currency functions when you are depositing/withdrawing or even resetting a players balance. Here is an example of what this looks like below.
