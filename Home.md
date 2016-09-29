@@ -1,5 +1,22 @@
 ## Economy API
 
+# Using this API
+If you do choose to add EconomyAPI as a plugin dependency here are some useful tips for your plugin to make it even better!
+
+Add it as a dependency in your _plugin.yml_: (or just add this line)
+
+     depend: [EconomyAPI]
+
+Make checks to see if the plugin is enabled on server startup:
+
+     public void onEnable(){
+       if(getServer().getPluginManager().isPluginEnabled("EconomyAPI")){
+          getLogger().info("Economy API is enabled!");
+       } else {
+          getLogger().warning("Economy API is not enabled!");
+       }
+     }
+     
 # How to define your own currency.
 Defining your own currency is very simple and very easy with this API all you have to do is make your class you want to make your custom currency in _implements Currency_. Here is an example below.
 
